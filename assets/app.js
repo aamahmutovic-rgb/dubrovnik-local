@@ -99,6 +99,15 @@ if(pf)pf.addEventListener("submit",e=>{
 });
 
 // ---- booking form on tour pages ----
+// sunset in Dubrovnik on "YYYY-MM-DD", in minutes after midnight, local time (same formula as sunset_min in tools/build.py)
+function sunsetMin(v){
+  const [y,m,d]=v.split("-").map(Number),n=Math.round((Date.UTC(y,m-1,d)-Date.UTC(y,0,1))/864e5)+1,g=2*Math.PI/365*(n-1+.75),C=Math.cos,S=Math.sin;
+  const eq=229.18*(.000075+.001868*C(g)-.032077*S(g)-.014615*C(2*g)-.040849*S(2*g));
+  const dc=.006918-.399912*C(g)+.070257*S(g)-.006758*C(2*g)+.000907*S(2*g)-.002697*C(3*g)+.00148*S(3*g),la=42.64*Math.PI/180;
+  const ha=Math.acos(C(90.833*Math.PI/180)/(C(la)*C(dc))-Math.tan(la)*Math.tan(dc))*180/Math.PI;
+  // summer time runs from the last Sunday of March to the last Sunday of October
+  const last=k=>{const x=new Date(Date.UTC(y,k,31));return 31-x.getUTCDay()},sum=(m>3||m===3&&d>=last(2))&&(m<10||m===10&&d<last(9));
+  return 720-4*(18.11-ha)-eq+(sum?120:60)}
 function initBooking(bf){
   if(host){
     // the operator's own site does not know the host, so a referred guest books with this form instead
@@ -142,6 +151,14 @@ function initBooking(bf){
   // options of one tour (2 or 4 hours, Kotor or Split): each has its own price and its own id in the booking system
   const ow=$("bOpts");if(ow)ow.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ow.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");d.tour=b.dataset.id;price=+b.dataset.price;upd()}));
   const tw=$("bTimes");if(tw)tw.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{tw.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("bTime").value=b.textContent}));
+  // tours that follow the sun: "early" is the afternoon start that moves when the sun sets before 19:00, bSun is a start counted back from the sunset
+  const hm=m=>Math.floor(m/60)+":"+String(m%60).padStart(2,"0");
+  const sunTimes=()=>{const v=$("bDate").value,sb=$("bSun");if(!v||!(sb||tw&&tw.dataset.early))return;const s=sunsetMin(v);
+    if(sb){const t=hm(Math.round((s-sb.dataset.before)/15)*15);$("bTime").value=t;sb.textContent="On your date: start at "+t+", sunset at "+hm(Math.round(s))+"."}
+    if(tw&&tw.dataset.early){const [late,early]=tw.dataset.early.split(","),hide=s<1140?late:early,show=s<1140?early:late;
+      tw.querySelectorAll("button").forEach(b=>{b.hidden=b.textContent===hide});
+      if($("bTime").value===hide)[...tw.querySelectorAll("button")].find(b=>b.textContent===show).click()}};
+  sunTimes();
   const cal=$("bCal"),db=$("bDateBtn");if(cal&&db){
     const MN=["January","February","March","April","May","June","July","August","September","October","November","December"],WD=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
     const iso=x=>x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");
@@ -160,7 +177,7 @@ function initBooking(bf){
     db.addEventListener("click",()=>open(cal.hidden));
     cal.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;
       if(b.dataset.m){view.setMonth(view.getMonth()+(+b.dataset.m));const lim=new Date(minD.getFullYear(),minD.getMonth(),1);if(view<lim)view=lim;draw()}
-      else if(b.dataset.d){$("bDate").value=b.dataset.d;label();open(false)}});
+      else if(b.dataset.d){$("bDate").value=b.dataset.d;label();sunTimes();open(false)}});
     label();if(location.hash==="#calendar")open(true)}
   const ERR={closed_day:"We are not running this tour on that day. Please pick another date.",full:"There are not enough places left on that departure. Please pick another date or time.",bad_date:"Please pick another date.",bad_guests:"Please check the number of guests.",
     bad_email:"Please check your email address.",bad_input:"Please check your name and phone number.",bad_time:"Please pick a start time.",not_bookable:"This tour cannot be booked at the moment.",too_many_requests:"Too many requests from this connection. Please try again in an hour."};

@@ -458,43 +458,47 @@
   "price": 40,
   "child": 0,
   "hours": 3,
-  "summary": "Paddle under the walls to Betina Cave beach for a snorkel and a snack.",
+  "summary": "Paddle from Pile along the city walls, take a half-hour break at Betina Cave and go all the way around Lokrum, with a sea cave on the way. Small groups in double kayaks.",
   "itinerary": [
-   "Launch at Pile beach",
-   "Under Lovrijenac and the walls",
-   "Betina Cave beach swim",
-   "Around Lokrum's west side"
+   "Meet your guide at Pile Park, then a short briefing and paddling lesson",
+   "Paddle along the city walls, with a stop on the water in front of the Old Town for a little history",
+   "On to Betina Cave beach, with a half-hour break to swim and rest",
+   "A full circle around Lokrum island, going into a sea cave on the way when the sea allows. We do not land on Lokrum",
+   "Back to Pile"
   ],
   "includes": [
-   "Kayak and paddle",
-   "Snorkel gear",
-   "Snack and water"
+   "Double kayak, paddles and life jacket",
+   "Guide, with stories about the Old Town",
+   "Drinking water"
   ],
-  "meet": "Pile beach",
-  "group": "Up to 14",
+  "meet": "Pile Park, just outside Pile Gate, the main western entrance to the Old Town. We walk down together to the cove below Fort Lovrijenac, where the kayaks are.",
+  "group": "Up to 10 double kayaks",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sea-kayak.html",
   "currency": "EUR",
   "rating": null
  },
  {
   "id": "sunset-kayak",
-  "title": "Sunset kayak with wine",
+  "title": "Sunset kayak around the walls and Lokrum",
   "cat": "kayak",
   "price": 49,
   "child": 35,
   "hours": 2.5,
-  "summary": "The walls route at golden hour, with wine and fruit on the beach.",
+  "summary": "The same route under the walls, to Betina Cave and around Lokrum, timed so that you are on the water when the sun goes down. We start 2 hours before sunset.",
   "itinerary": [
-   "Paddle at sunset",
-   "Stop at Betina Cave",
-   "Back in the twilight"
+   "Meet your guide at Pile Park, then a short briefing and paddling lesson",
+   "Paddle along the city walls, with a stop on the water in front of the Old Town for a little history",
+   "On to Betina Cave beach, with a half-hour break to swim and rest",
+   "A full circle around Lokrum island, going into a sea cave on the way when the sea allows. We do not land on Lokrum",
+   "Sunset on the water, then back to Pile in the last light"
   ],
   "includes": [
-   "Kayak",
-   "Wine and fruit"
+   "Double kayak, paddles and life jacket",
+   "Guide, with stories about the Old Town",
+   "Drinking water"
   ],
-  "meet": "Pile beach",
-  "group": "Up to 14",
+  "meet": "Pile Park, just outside Pile Gate, the main western entrance to the Old Town. We walk down together to the cove below Fort Lovrijenac, where the kayaks are.",
+  "group": "Up to 10 double kayaks",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-kayak.html",
   "currency": "EUR",
   "rating": null
