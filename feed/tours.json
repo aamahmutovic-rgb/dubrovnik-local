@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "old-town-history-walk",
+  "title": "Old Town history walk",
+  "cat": "walk",
+  "price": 25,
+  "child": 0,
+  "hours": 1.5,
+  "summary": "A loop through the whole Old Town from Pile Gate: Stradun, Prijeko, the synagogue, Sponza, Ploče Gate, the Old Port, the Rector's Palace, the Cathedral, the Jesuit Stairs and Buža, with the story of the Republic of Ragusa. 90 minutes.",
+  "itinerary": [
+   "Start at Pile Gate, by the Big Onofrio Fountain",
+   "Franciscan Monastery and its 1317 pharmacy",
+   "Stradun, the main street",
+   "Prijeko and the lanes north of Stradun",
+   "Buža Gate in the north wall",
+   "The old synagogue in Žudioska street",
+   "Sponza Palace",
+   "Dominican Monastery",
+   "Ploče Gate",
+   "The Old Port",
+   "Orlando's Column and the Church of St Blaise",
+   "Rector's Palace",
+   "The Cathedral",
+   "Gundulić Square and its morning market",
+   "The Jesuit Stairs",
+   "Buža, the hole in the wall above the sea",
+   "Rupe granary",
+   "Od Puča street, and back to Pile Gate"
+  ],
+  "includes": [
+   "Licensed local guide",
+   "Map of local food spots"
+  ],
+  "meet": "Pile Gate, by the Big Onofrio Fountain",
+  "group": "Up to 15",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/old-town-history-walk.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "game-of-thrones-walk",
+  "title": "Game of Thrones filming locations walk",
+  "cat": "got",
+  "price": 30,
+  "child": 15,
+  "hours": 2,
+  "summary": "King's Landing on foot: the Walk of Shame steps, Blackwater Bay and the Red Keep.",
+  "itinerary": [
+   "Jesuit staircase, the Walk of Shame",
+   "Lovrijenac fortress as the Red Keep",
+   "Gradac Park, the Purple Wedding",
+   "Minčeta Tower, the House of the Undying"
+  ],
+  "includes": [
+   "Guide",
+   "Photo stops with props"
+  ],
+  "meet": "Pile Gate",
+  "group": "Up to 15",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/game-of-thrones-walk.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "blue-cave-speedboat",
+  "title": "Blue Cave Group Tour: Half Day with Six Caves and Šunj Beach",
+  "cat": "boat",
+  "price": 65,
+  "child": 45.5,
+  "hours": 4,
+  "summary": "The signature shared boat trip, every day at 10:00 and 14:00: swim into the Blue Cave on Koločep, see six sea caves with the Green Cave and finish on sandy Šunj beach. Small group, up to 10 guests.",
+  "itinerary": [
+   "Meet your captain and crew at the Port of Gruž. Departures every day at 10:00 and 14:00",
+   "The Blue Cave: the entrance is low, so you swim in from the boat, and inside the sunlight turns the water a glowing blue",
+   "Six caves along the Elaphiti coast, including the Green Cave, with optional cliff jumping at safe, deep-water spots",
+   "Swim and relax in the shallow, sandy bay of Šunj on Lopud island",
+   "A relaxed cruise back along the coast to the Port of Gruž, after about 4 hours"
+  ],
+  "includes": [
+   "Local captain and crew guide",
+   "Snorkelling gear",
+   "Drinking water",
+   "No entrance ticket needed for the Blue Cave"
+  ],
+  "meet": "Port of Gruž. The exact meeting point is sent on WhatsApp when your seats are confirmed",
+  "group": "Up to 10 per boat",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/blue-cave-speedboat.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "elafiti-islands-cruise",
+  "title": "Full Day Elaphiti Islands Cruise with Lunch",
+  "cat": "boat",
+  "price": 65,
+  "child": 45.5,
+  "hours": 7,
+  "summary": "Three islands in one relaxed day, Lopud, Šipan and Koločep, on a large double-deck boat with lunch cooked on board. Every day from 10:00 to 17:00.",
+  "itinerary": [
+   "Pickup in town and departure from Dubrovnik at 10:00",
+   "Lopud, about 3 hours: pine forest, the botanical garden or sandy Šunj beach",
+   "Šipan, about 1 hour, the island of olive groves, then lunch on board",
+   "Koločep, about 45 minutes",
+   "Back in Dubrovnik by 17:00"
+  ],
+  "includes": [
+   "Guided tour in English, Spanish and French",
+   "Generous lunch cooked on board: fish, chicken or vegetarian",
+   "Wine, beer and water",
+   "Pickup from town, including the Old Town"
+  ],
+  "meet": "Pickup from town included, also from the Old Town",
+  "group": "Big boat, around 100 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/elafiti-islands-cruise.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "ribica-blue-cave-lunch",
+  "title": "Elaphiti Islands and Blue Cave on the Ribica, with Lunch at Kapetanova Kuća",
+  "cat": "boat",
+  "price": 70,
+  "child": 50,
+  "hours": 8,
+  "summary": "A full day around the Elaphiti Islands on the wooden boat Ribica, with a visit to the Blue Cave and a grilled lunch at Kapetanova kuća, the Captain's House. From 9:00 to 17:00, pick-up included.",
+  "itinerary": [
+   "Pick-up at the stop nearest to you, then a 9:00 start on the Ribica",
+   "Cruise through the Elaphiti Islands",
+   "Visit to the Blue Cave, when the sea allows",
+   "Lunch at Kapetanova kuća: soup, a small salad and local white fish, chicken or a vegetarian dish from the grill",
+   "Back in Dubrovnik at 17:00"
+  ],
+  "includes": [
+   "Pick-up at the stop nearest to your accommodation",
+   "Boat trip on the Ribica",
+   "Visit to the Blue Cave",
+   "Lunch at Kapetanova kuća: soup, a small salad and a main course from the grill (local white fish, chicken or vegetarian)"
+  ],
+  "meet": "Pick-up is included, at the stop nearest to where you are staying. If you stay in the Old Town, we pick you up at Pile Gate. For the Pile area it is the stop by the fire station (Vatrogasci). Write the name of your apartment or hotel in the booking form and we send you the stop and the exact time.",
+  "group": "Group tour on the wooden boat Ribica",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/ribica-blue-cave-lunch.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "mostar-kravice",
+  "title": "Mostar and Kravice waterfalls by bus",
+  "cat": "trip",
+  "price": 30,
+  "child": 0,
+  "hours": 12,
+  "summary": "Bosnia and Herzegovina in a day for €30: the stone village of Počitelj, Mostar and its Old Bridge, and the green pool under the Kravice waterfalls.",
+  "itinerary": [
+   "Pick-up from 6:20 at the stop nearest to you, then north along the coast",
+   "Border crossing into Bosnia and Herzegovina",
+   "Počitelj: a stone fortress village above the Neretva",
+   "Mostar: the Old Bridge, the bazaar and time for lunch",
+   "Kravice waterfalls: a walk down to the pool and a swim in the warm months",
+   "Back in Dubrovnik in the evening"
+  ],
+  "includes": [
+   "Return transport by bus",
+   "Guide"
+  ],
+  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35.",
+  "group": "Group tour by bus",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/mostar-kravice.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "montenegro-kotor-perast",
+  "title": "Montenegro day trip by minibus: Perast and Kotor",
+  "cat": "trip",
+  "price": 60,
+  "child": 0,
+  "hours": 11,
+  "summary": "A full day in the Bay of Kotor by road: the baroque waterfront of Perast, the walled town of Kotor and the ferry across the bay on the way home.",
+  "itinerary": [
+   "Pick-up from 6:20 at the stop nearest to you",
+   "Border crossing into Montenegro",
+   "The road around the Bay of Kotor",
+   "Perast, with time to cross to Our Lady of the Rocks",
+   "Kotor old town",
+   "Ferry across the bay and back to Dubrovnik in the evening"
+  ],
+  "includes": [
+   "Return transport by minibus",
+   "Guide"
+  ],
+  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35, Župa (Kupari, Srebreno, Mlini, Plat) about 7:00.",
+  "group": "Small group by minibus",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/montenegro-kotor-perast.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "korcula-ston",
+  "title": "Korčula and Ston day trip with wine tasting",
+  "cat": "trip",
+  "price": 85,
+  "child": 0,
+  "hours": 8,
+  "summary": "Marco Polo's island town and the walls of Ston in one day, with a wine tasting at a local winery.",
+  "itinerary": [
+   "Leave Dubrovnik at 8:00",
+   "Stop in Ston: the walls and salt pans",
+   "Wine tasting at a local winery",
+   "Korčula old town",
+   "Back in Dubrovnik around 16:00"
+  ],
+  "includes": [
+   "Transport",
+   "Guide",
+   "Wine tasting at a local winery"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Up to 16",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/korcula-ston.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "city-walls-tour",
+  "title": "Private city walls tour with a local historian",
+  "cat": "walk",
+  "price": 80,
+  "child": 0,
+  "hours": 2,
+  "summary": "A private walk of the full 2 km circuit with a local historian and the stories behind each tower. Walls ticket not included.",
+  "itinerary": [
+   "Enter at Pile before the midday heat",
+   "Minčeta Tower, the highest point",
+   "Views over Lokrum and the Old Port",
+   "Fort St. John",
+   "Finish above Ploče Gate"
+  ],
+  "includes": [
+   "Private licensed guide, a local historian"
+  ],
+  "meet": "Pile Gate, by the Big Onofrio Fountain",
+  "group": "Private, up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/city-walls-tour.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "shore-walls-cable-car",
+  "title": "Shore excursion: walls, Old Town and cable car",
+  "cat": "shore",
+  "price": 89,
+  "child": 49,
+  "hours": 4,
+  "summary": "Port pickup, guided Old Town, the walls and the cable car, back on board on time.",
+  "itinerary": [
+   "Pickup at Gruž cruise terminal",
+   "Old Town guided walk",
+   "Walls with your guide",
+   "Cable car up Srđ",
+   "Return to the ship"
+  ],
+  "includes": [
+   "Port transfer",
+   "Walls ticket",
+   "Cable car ticket",
+   "Guide",
+   "Back-to-ship guarantee"
+  ],
+  "meet": "Gruž cruise port",
+  "group": "Up to 12",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/shore-walls-cable-car.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "blue-cave-private-4h",
+  "title": "4 Hour Private Boat Tour: Blue Cave, Green Cave & Six Caves",
+  "cat": "boat",
+  "price": 300,
+  "child": 0,
+  "hours": 4,
+  "summary": "Half a day on a private boat with a local captain: six sea caves with the Green Cave, a swim in the Blue Cave on Koločep, a quiet cove and sandy Šunj beach if you like. Price per boat.",
+  "itinerary": [
+   "Meet your captain at the Port of Gruž. Departures at 9:00, 10:00, 14:00 or 14:30",
+   "The Green Cave and six sea caves along the islands' rocky coast, where the light turns the water bright green",
+   "The Blue Cave on Koločep: swim in through the low entrance and the water around you glows blue",
+   "A quiet cove on Koločep to swim, snorkel and relax on board",
+   "Optional: Šunj beach on Lopud, a wide sandy bay with shallow, warm water",
+   "A relaxed cruise back along the coast to the Port of Gruž"
+  ],
+  "includes": [
+   "Private boat with a licensed local captain",
+   "Fuel for the tour",
+   "Water, soft drinks, beer and wine",
+   "Snorkelling gear and towels",
+   "Music system",
+   "Children's life jackets"
+  ],
+  "meet": "Port of Gruž, other ports by arrangement",
+  "group": "Up to 12 per boat",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/blue-cave-private-4h.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "six-caves-2h",
+  "title": "2 Hour Blue & Green Cave Small Group Tour",
+  "cat": "boat",
+  "price": 50,
+  "child": 0,
+  "hours": 2,
+  "summary": "Six sea caves in two hours: swim in the Blue Cave, see the Green Cave and four more caves along the cliffs. Small groups, never more than 10 guests.",
+  "itinerary": [
+   "Meet your captain at the Port of Gruž",
+   "The Blue Cave: swim in from the boat when the sea allows it",
+   "The Green Cave, where the light gives the water an emerald colour",
+   "Four more sea caves along the cliffs",
+   "Back at the Port of Gruž after about 2 hours"
+  ],
+  "includes": [
+   "Local captain",
+   "Drinking water"
+  ],
+  "meet": "Port of Gruž. The exact meeting point is sent on WhatsApp",
+  "group": "Up to 10 per boat",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/six-caves-2h.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "sunset-sail",
+  "title": "Sunset group cruise under the walls",
+  "cat": "boat",
+  "price": 25,
+  "child": 0,
+  "hours": 2,
+  "summary": "Wooden sailing boat past Lokrum and the walls at golden hour.",
+  "itinerary": [
+   "Leave the Old Port at sunset",
+   "Sail around Lokrum",
+   "Walls lit up from the sea"
+  ],
+  "includes": [
+   "Skipper",
+   "Glass of local wine"
+  ],
+  "meet": "Old Port",
+  "group": "Up to 20",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-sail.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "private-sunset-cruise",
+  "title": "Private Sunset Cruise: Proposals & Celebrations",
+  "cat": "boat",
+  "price": 100,
+  "child": 0,
+  "hours": 1,
+  "summary": "The Old Town walls and Lokrum in the evening light, then sunset on the open sea, on a boat that is only yours. €100 for up to 7 guests.",
+  "itinerary": [
+   "Leave the Port of Gruž before sunset",
+   "Cruise slowly below the Old Town walls and forts as the stone turns gold",
+   "Around Lokrum island, with a swim stop if you like",
+   "Sunset on the open sea, behind the Elaphiti Islands",
+   "Back in Dubrovnik after about 1 hour, as the lights of the town come on"
+  ],
+  "includes": [
+   "Private boat with a local captain",
+   "Fuel",
+   "Wine and beer on board",
+   "Proposal or celebration set-up on request"
+  ],
+  "meet": "Port of Gruž",
+  "group": "Up to 12 per boat",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/private-sunset-cruise.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "early-walls",
+  "title": "Private early bird walls tour at 8 am",
+  "cat": "walk",
+  "price": 90,
+  "child": 0,
+  "hours": 1.5,
+  "summary": "A private walk on the walls before the crowds, in soft morning light. Walls ticket not included.",
+  "itinerary": [
+   "First entry of the day",
+   "Photo stops on the sea side"
+  ],
+  "includes": [
+   "Private licensed guide"
+  ],
+  "meet": "Pile Gate",
+  "group": "Private, up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/early-walls.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "lokrum-ticket",
+  "title": "Lokrum island boat and entry",
+  "cat": "tix",
+  "price": 27,
+  "child": 5,
+  "hours": 4,
+  "summary": "Boat from the Old Port plus entry to the nature reserve: peacocks, a salt lake and a botanical garden.",
+  "itinerary": [
+   "Boats every 30 minutes in season",
+   "Benedictine monastery and gardens",
+   "Dead Sea salt lake for swimming",
+   "Last boat back in the evening"
+  ],
+  "includes": [
+   "Return boat",
+   "Island entry"
+  ],
+  "meet": "Old Port",
+  "group": "No limit",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/lokrum-ticket.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "sea-kayak",
+  "title": "Sea kayak around the walls and Lokrum",
+  "cat": "kayak",
+  "price": 40,
+  "child": 0,
+  "hours": 3,
+  "summary": "Paddle under the walls to Betina Cave beach for a snorkel and a snack.",
+  "itinerary": [
+   "Launch at Pile beach",
+   "Under Lovrijenac and the walls",
+   "Betina Cave beach swim",
+   "Around Lokrum's west side"
+  ],
+  "includes": [
+   "Kayak and paddle",
+   "Snorkel gear",
+   "Snack and water"
+  ],
+  "meet": "Pile beach",
+  "group": "Up to 14",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sea-kayak.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "sunset-kayak",
+  "title": "Sunset kayak with wine",
+  "cat": "kayak",
+  "price": 49,
+  "child": 35,
+  "hours": 2.5,
+  "summary": "The walls route at golden hour, with wine and fruit on the beach.",
+  "itinerary": [
+   "Paddle at sunset",
+   "Stop at Betina Cave",
+   "Back in the twilight"
+  ],
+  "includes": [
+   "Kayak",
+   "Wine and fruit"
+  ],
+  "meet": "Pile beach",
+  "group": "Up to 14",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-kayak.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "montenegro-boat",
+  "title": "Montenegro by boat: Our Lady of the Rocks and Kotor",
+  "cat": "trip",
+  "price": 75,
+  "child": 0,
+  "hours": 11.5,
+  "summary": "See the Bay of Kotor the way it was meant to be seen, from the water: a boat cruise with a stop at Our Lady of the Rocks, then three hours in Kotor.",
+  "itinerary": [
+   "Pick-up from 6:20 at the stop nearest to you, then the drive to Montenegro",
+   "Board the boat in the bay, before Perast",
+   "Cruise the Bay of Kotor from the open deck",
+   "Stop on the island of Our Lady of the Rocks",
+   "Continue by boat to Kotor",
+   "Three hours in Kotor old town",
+   "Drive back to Dubrovnik"
+  ],
+  "includes": [
+   "Transport from Dubrovnik and back",
+   "Boat cruise in the Bay of Kotor",
+   "The boat ride to Our Lady of the Rocks, so you do not pay the usual €10 on the spot",
+   "A drink on board",
+   "English-speaking guide"
+  ],
+  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35, Župa (Kupari, Srebreno, Mlini, Plat) about 7:00.",
+  "group": "Group tour",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/montenegro-boat.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "montenegro-private-van",
+  "title": "Private Montenegro tour by van: Perast and Kotor",
+  "cat": "trip",
+  "price": 350,
+  "child": 0,
+  "hours": 11,
+  "summary": "Perast, Our Lady of the Rocks and Kotor in your own van, with the stops you choose. €350 for the whole group, up to 8 guests.",
+  "itinerary": [
+   "Pick-up at your accommodation, usually at 7:30",
+   "The road around the Bay of Kotor, with photo stops",
+   "Perast, with time to cross to Our Lady of the Rocks",
+   "Kotor old town and lunch where you like",
+   "Ferry across the bay and back to your door"
+  ],
+  "includes": [
+   "Private van with a driver",
+   "Pick-up and drop-off at your accommodation",
+   "Only your group"
+  ],
+  "meet": "In front of your accommodation, or at the nearest place a van can reach. In the Old Town that is Pile, Ploče or Buža Gate.",
+  "group": "Private, up to 8 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/montenegro-private-van.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "mostar-private-van",
+  "title": "Private Mostar and Kravice tour by van",
+  "cat": "trip",
+  "price": 350,
+  "child": 0,
+  "hours": 11,
+  "summary": "Mostar, Počitelj and the Kravice waterfalls in your own van, at your own pace. €350 for the whole group, up to 8 guests.",
+  "itinerary": [
+   "Pick-up at your accommodation, usually at 7:30",
+   "Počitelj fortress village",
+   "Mostar: the Old Bridge, the bazaar and lunch where you like",
+   "Kravice waterfalls, with as much time to swim as you want",
+   "Back at your door in the evening"
+  ],
+  "includes": [
+   "Private van with a driver",
+   "Pick-up and drop-off at your accommodation",
+   "Only your group"
+  ],
+  "meet": "In front of your accommodation, or at the nearest place a van can reach. In the Old Town that is Pile, Ploče or Buža Gate.",
+  "group": "Private, up to 8 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/mostar-private-van.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "rectors-palace-cathedral",
+  "title": "Rector's Palace and Cathedral guided visit",
+  "cat": "walk",
+  "price": 35,
+  "child": 15,
+  "hours": 1,
+  "summary": "Inside the palace where the Rector lived under lock for his one-month term, then the Cathedral treasury.",
+  "itinerary": [
+   "Palace atrium and courtroom",
+   "Rector's rooms and the Republic's laws",
+   "Cathedral and treasury relics"
+  ],
+  "includes": [
+   "Palace entry",
+   "Guide"
+  ],
+  "meet": "Luža Square, by Orlando's Column",
+  "group": "Up to 12",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/rectors-palace-cathedral.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "ston-oysters-wine",
+  "title": "Ston oysters and Pelješac wine",
+  "cat": "food",
+  "price": 85,
+  "child": 0,
+  "hours": 6,
+  "summary": "Fresh oysters on the farm in Mali Ston bay, then Plavac Mali tastings.",
+  "itinerary": [
+   "Boat to the oyster beds",
+   "Oysters and mussels with local wine",
+   "Two Pelješac wineries"
+  ],
+  "includes": [
+   "Transport",
+   "Tastings",
+   "Oysters"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/ston-oysters-wine.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "old-town-food-tour",
+  "title": "Old Town food tour",
+  "cat": "food",
+  "price": 79,
+  "child": 49,
+  "hours": 3,
+  "summary": "Six tastings: black risotto, rozata, local cheese and Dalmatian wines.",
+  "itinerary": [
+   "Market at Gundulić Square",
+   "Konoba lunch stop",
+   "Rozata and wine to finish"
+  ],
+  "includes": [
+   "Six tastings",
+   "Drinks",
+   "Guide"
+  ],
+  "meet": "Gundulić Square",
+  "group": "Up to 10",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/old-town-food-tour.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "got-lokrum-combo",
+  "title": "Game of Thrones and Lokrum combo",
+  "cat": "got",
+  "price": 69,
+  "child": 35,
+  "hours": 5,
+  "summary": "Old Town filming spots, then the boat to Lokrum to see the Iron Throne replica and swim.",
+  "itinerary": [
+   "Old Town filming walk",
+   "Boat to Lokrum",
+   "Iron Throne at the monastery",
+   "Free time to swim"
+  ],
+  "includes": [
+   "Guide",
+   "Lokrum boat and entry"
+  ],
+  "meet": "Pile Gate",
+  "group": "Up to 12",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/got-lokrum-combo.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "shore-panorama",
+  "title": "Dubrovnik panorama tour by cabrio bus with a guide",
+  "cat": "shore",
+  "price": 35,
+  "child": 0,
+  "hours": 1.5,
+  "summary": "90 minutes around the whole city on an open-top cabrio bus with a guide: the Port of Gruž, the Franjo Tuđman bridge, the source of the Ombla river, Babin Kuk and a photo stop just below Mount Srđ, where the Old Town looks its best. Uncrowded stops, few steps.",
+  "itinerary": [
+   "Board the open-top cabrio bus at Pile Gate, or right in front of your cruise ship at the Port of Gruž",
+   "Cross to the Franjo Tuđman bridge for the view over the bay",
+   "The source of the Ombla, one of the shortest rivers in the world",
+   "Babin Kuk and the Lapad peninsula",
+   "Climb to the panorama photo stop just below Mount Srđ, the best angle on the Old Town, with Lokrum behind it",
+   "Back after 90 minutes"
+  ],
+  "includes": [
+   "Open-top cabrio bus",
+   "Guide",
+   "Photo stops"
+  ],
+  "meet": "Pile Gate, at the entrance to the Old Town. Cruise guests: right in front of your ship at the Port of Gruž",
+  "group": "Bus tour",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/shore-panorama.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "siege-history-tour",
+  "title": "Private Dubrovnik 1991 siege history tour",
+  "cat": "walk",
+  "price": 90,
+  "child": 0,
+  "hours": 3,
+  "summary": "Mount Srđ fort, the Homeland War museum and stories from people who lived through the siege.",
+  "itinerary": [
+   "Drive up to Mount Srđ",
+   "Imperial Fort and war museum",
+   "Siege-era sites in the Old Town"
+  ],
+  "includes": [
+   "Transport",
+   "Museum entry",
+   "Guide"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Private tour",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/siege-history-tour.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "private-speedboat",
+  "title": "Private Boat Tours with Your Own Captain: 2, 4, 6 or 8 Hours",
+  "cat": "boat",
+  "price": 240,
+  "child": 0,
+  "hours": 2,
+  "summary": "The whole boat is only for your group, with a licensed local captain. Choose 2, 4, 6 or 8 hours, your route and your stops. Price per boat, captain and fuel included.",
+  "itinerary": [
+   "2 hours, from €240: around the Old Town walls and Lokrum, or out to the Blue Cave and Green Cave for a swim",
+   "4 hours, from €300: Koločep, six sea caves, the Blue Cave and Šunj beach if you like",
+   "6 hours, from €400: Šunj beach, Lopud, the Green Lagoon and the caves",
+   "Full day, from €500: Koločep, Lopud and Šipan, the caves, the Green Lagoon and a long lunch"
+  ],
+  "includes": [
+   "Private boat with a licensed local captain",
+   "Fuel",
+   "Only your group on board"
+  ],
+  "meet": "Port of Gruž, boarding near the Old Town by arrangement",
+  "group": "Up to 12 per boat",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/private-speedboat.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "mljet-national-park",
+  "title": "Mljet Island Group Boat Tour: National Park Day Trip",
+  "cat": "boat",
+  "price": 150,
+  "child": 0,
+  "hours": 9,
+  "summary": "A full day to Croatia's greenest island: swim stops at the Green Lagoon and in the Blue Cave, then the National Park, the salt lakes and quiet bays.",
+  "itinerary": [
+   "The boat leaves the Port of Gruž at 8:00",
+   "Swim stop at the Green Lagoon",
+   "The Blue Cave on Koločep: swim in from the boat if you like",
+   "Mljet National Park: about two hours to cycle around the lakes",
+   "Lunch under the peka, the island's slow-cooked speciality, paid at the restaurant",
+   "The warm salt lakes and St Mary islet",
+   "One more swim in a quiet bay, and Odysseus' Cave if time and the sea allow",
+   "Back in Dubrovnik at 17:00"
+  ],
+  "includes": [
+   "Boat with a local captain",
+   "Swim stops on the way",
+   "Snorkelling gear on board"
+  ],
+  "meet": "Port of Gruž, on the pier",
+  "group": "Group tour",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/mljet-national-park.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "konavle-wine",
+  "title": "Konavle wine and countryside",
+  "cat": "food",
+  "price": 75,
+  "child": 0,
+  "hours": 5,
+  "summary": "Family wineries of the Konavle valley and the revived Malvasija Dubrovačka.",
+  "itinerary": [
+   "Two family cellars",
+   "Home-made pršut and cheese",
+   "Village of Čilipi"
+  ],
+  "includes": [
+   "Transport",
+   "Tastings",
+   "Snacks"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/konavle-wine.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "tuk-tuk-tour",
+  "title": "Dubrovnik tuk tuk tour with a guide",
+  "cat": "adv",
+  "price": 50,
+  "child": 0,
+  "hours": 2,
+  "summary": "Two hours around Dubrovnik by electric tuk tuk with an English-speaking guide. Join a shared tour or take a private one.",
+  "itinerary": [
+   "Your guide picks you up by tuk tuk wherever you are in Dubrovnik",
+   "Ride to the viewpoints above the town",
+   "Photo stops on the way",
+   "Back after 2 hours"
+  ],
+  "includes": [
+   "Tuk tuk and driver",
+   "English-speaking guide"
+  ],
+  "meet": "Anywhere in Dubrovnik: we pick you up where you are, also right in front of your cruise ship",
+  "group": "Shared or private",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/tuk-tuk-tour.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "atv-panorama",
+  "title": "Panorama ATV safari",
+  "cat": "adv",
+  "price": 90,
+  "child": 0,
+  "hours": 2,
+  "summary": "Ride the hills behind Dubrovnik to a hidden village with views over the islands.",
+  "itinerary": [
+   "Safety briefing",
+   "Off-road trails on Srđ",
+   "Village stop with drinks"
+  ],
+  "includes": [
+   "ATV",
+   "Helmet",
+   "Drinks"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Up to 10",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/atv-panorama.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "cavtat-boat",
+  "title": "Cavtat by boat",
+  "cat": "boat",
+  "price": 20,
+  "child": 10,
+  "hours": 5,
+  "summary": "Taxi boat down the coast to the harbour town of Cavtat. Free time to swim and eat.",
+  "itinerary": [
+   "Boats leave the Old Port about every 30 minutes, the first at 8:00",
+   "About 45 minutes along the coast",
+   "Free time in Cavtat, with a walk to the Račić mausoleum",
+   "Boats back about every 30 minutes, in season the last around 19:30"
+  ],
+  "includes": [
+   "Return boat"
+  ],
+  "meet": "Old Port, at the boat pier",
+  "group": "No limit",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/cavtat-boat.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "cooking-class",
+  "title": "Dalmatian cooking class",
+  "cat": "food",
+  "price": 95,
+  "child": 60,
+  "hours": 4,
+  "summary": "Cook peka or fish stew with a local family, then eat it with their wine.",
+  "itinerary": [
+   "Shop at the market",
+   "Cook with the family",
+   "Long lunch"
+  ],
+  "includes": [
+   "Ingredients",
+   "Lunch",
+   "Wine"
+  ],
+  "meet": "Gruž market",
+  "group": "Up to 10",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/cooking-class.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "stand-up-paddle",
+  "title": "Stand-up paddle in Lapad bay",
+  "cat": "kayak",
+  "price": 35,
+  "child": 25,
+  "hours": 1.5,
+  "summary": "An easy SUP session in calm water, good for beginners.",
+  "itinerary": [
+   "Short lesson on the beach",
+   "Paddle along Lapad bay"
+  ],
+  "includes": [
+   "Board and paddle",
+   "Instructor"
+  ],
+  "meet": "Lapad beach",
+  "group": "Up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/stand-up-paddle.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "jewish-quarter-walk",
+  "title": "Hidden lanes and the old synagogue",
+  "cat": "walk",
+  "price": 25,
+  "child": 10,
+  "hours": 1,
+  "summary": "Žudioska street, one of Europe's oldest working synagogues, and the side lanes most visitors miss.",
+  "itinerary": [
+   "Žudioska street",
+   "Synagogue museum",
+   "Prijeko street and the north stair lanes"
+  ],
+  "includes": [
+   "Guide",
+   "Synagogue entry"
+  ],
+  "meet": "Sponza Palace",
+  "group": "Up to 10",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/jewish-quarter-walk.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "canyoning",
+  "title": "Canyoning in the Neretva hinterland",
+  "cat": "adv",
+  "price": 95,
+  "child": 0,
+  "hours": 7,
+  "summary": "Jump, slide and swim through a river canyon about an hour from the city.",
+  "itinerary": [
+   "Drive to the canyon",
+   "Guided descent",
+   "Picnic"
+  ],
+  "includes": [
+   "Transport",
+   "Wetsuit",
+   "Guide"
+  ],
+  "meet": "Hotel pickup",
+  "group": "Up to 12",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/canyoning.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "shore-cavtat-konavle",
+  "title": "Shore excursion: Cavtat and Konavle",
+  "cat": "shore",
+  "price": 79,
+  "child": 40,
+  "hours": 4.5,
+  "summary": "Escape the cruise crowds: Cavtat harbour, a Konavle winery and back to the ship.",
+  "itinerary": [
+   "Pickup at the ship",
+   "Cavtat harbour walk",
+   "Konavle family winery",
+   "Return to the port"
+  ],
+  "includes": [
+   "Transport",
+   "Guide",
+   "Tasting"
+  ],
+  "meet": "Gruž cruise port",
+  "group": "Up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/shore-cavtat-konavle.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "city-walls-ticket",
+  "title": "City walls entry ticket",
+  "cat": "tix",
+  "price": 40,
+  "child": 15,
+  "hours": 2,
+  "summary": "Valid one day. Enter at Pile Gate, Fort St. John or Fort St. Luke. €15 from November to February.",
+  "itinerary": [
+   "Enter at any of the three entrances",
+   "Walk the full loop anti-clockwise",
+   "Last entry one hour before closing"
+  ],
+  "includes": [
+   "Entry ticket",
+   "Fort Lovrijenac entry"
+  ],
+  "meet": "Pile Gate",
+  "group": "No limit",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/city-walls-ticket.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "cable-car-ticket",
+  "title": "Cable car return ticket",
+  "cat": "tix",
+  "price": 30,
+  "child": 15,
+  "hours": 1,
+  "summary": "A very short ride, under four minutes, to the top of Mount Srđ. The terrace is often crowded, so compare it with the cabrio panorama bus first.",
+  "itinerary": [
+   "Lower station above Ploče",
+   "Viewing terrace and restaurant",
+   "Open until 11 pm in summer"
+  ],
+  "includes": [
+   "Return ride"
+  ],
+  "meet": "Lower station above Ploče Gate",
+  "group": "No limit",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/cable-car-ticket.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "dubrovnik-pass",
+  "title": "Dubrovnik Pass, 1 day",
+  "cat": "tix",
+  "price": 35,
+  "child": 15,
+  "hours": 8,
+  "summary": "City walls, the Rector's Palace and other museums, plus city buses for a day.",
+  "itinerary": [
+   "City walls",
+   "Rector's Palace and Maritime Museum",
+   "Unlimited city buses that day"
+  ],
+  "includes": [
+   "Walls",
+   "Museums",
+   "Buses"
+  ],
+  "meet": "Digital pass on your phone",
+  "group": "No limit",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/dubrovnik-pass.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "airport-transfer",
+  "title": "Airport transfer to the Old Town",
+  "cat": "xfer",
+  "price": 45,
+  "child": 0,
+  "hours": 0.5,
+  "summary": "Fixed-price private transfer from Čilipi airport. €45 per car for up to 3 people with luggage, €65 per van for up to 8.",
+  "itinerary": [
+   "Driver waits with a name sign",
+   "Free waiting if your flight is late",
+   "Drop at the closest gate"
+  ],
+  "includes": [
+   "Private car",
+   "Luggage"
+  ],
+  "meet": "At your hotel, apartment or the airport arrivals hall. Enter the address when you book.",
+  "group": "Car up to 3, van up to 8",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/airport-transfer.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "private-van-transfer",
+  "title": "Private van transfer to Split or Kotor",
+  "cat": "xfer",
+  "price": 250,
+  "child": 0,
+  "hours": 4,
+  "summary": "Door-to-door private transfer with photo stops. €250 per vehicle to Kotor, €450 per vehicle to Split.",
+  "itinerary": [
+   "Pickup at your door",
+   "Stops on the way",
+   "Border paperwork handled"
+  ],
+  "includes": [
+   "Van and driver"
+  ],
+  "meet": "At your hotel, apartment or the airport arrivals hall. Enter the address when you book.",
+  "group": "Up to 7 per van",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/private-van-transfer.html",
+  "currency": "EUR",
+  "rating": null
+ }
+]
