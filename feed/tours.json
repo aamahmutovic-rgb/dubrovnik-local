@@ -223,6 +223,33 @@
   "rating": null
  },
  {
+  "id": "elaphiti-small-boat",
+  "title": "Small-Boat Elaphiti Islands Trip with a Captain Who Cooks",
+  "cat": "boat",
+  "price": 60,
+  "child": 0,
+  "hours": 6,
+  "summary": "A day on the Elaphiti Islands on a small wooden boat, with up to about 20 guests. Lopud, Koločep and Šipan, and lunch on board cooked by the captain himself. From 10:00 to 16:00.",
+  "itinerary": [
+   "Departure at 10:00, with pick-up possible",
+   "Lopud, about 3 hours, with the option of a golf buggy ride across the island",
+   "Koločep, about 1 hour",
+   "Šipan, about 1 hour",
+   "Lunch on board, cooked by the captain",
+   "Back at 16:00"
+  ],
+  "includes": [
+   "Boat trip on a small wooden boat",
+   "Stops on Lopud (about 3 hours), Koločep (1 hour) and Šipan (1 hour)",
+   "Lunch on board, cooked by the captain"
+  ],
+  "meet": "The boat leaves at 10:00. Pick-up is possible: write where you are staying in the booking form, and we confirm your pick-up point and time together with the booking.",
+  "group": "Small group, up to about 20 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/elaphiti-small-boat.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
   "id": "city-walls-tour",
   "title": "Private city walls tour with a local historian",
   "cat": "walk",
