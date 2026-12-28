@@ -117,14 +117,14 @@
  },
  {
   "id": "ribica-blue-cave-lunch",
-  "title": "Elaphiti Islands and Blue Cave on the Ribica, with Lunch at Kapetanova Kuća",
+  "title": "Elaphiti Islands and Blue Cave with Lunch at Kapetanova Kuća",
   "cat": "boat",
   "price": 70,
   "child": 50,
   "hours": 8,
-  "summary": "A full day around the Elaphiti Islands on the wooden boat Ribica, with a visit to the Blue Cave and a grilled lunch at Kapetanova kuća, the Captain's House. From 9:00 to 17:00, pick-up included.",
+  "summary": "A full day around the Elaphiti Islands on a wooden boat, with a visit to the Blue Cave and a grilled lunch at Kapetanova kuća, the Captain's House. From 9:00 to 17:00, pick-up included.",
   "itinerary": [
-   "Pick-up at the stop nearest to you, then a 9:00 start on the Ribica",
+   "Pick-up at the stop nearest to you, then a 9:00 start by boat",
    "Cruise through the Elaphiti Islands",
    "Visit to the Blue Cave, when the sea allows",
    "Lunch at Kapetanova kuća: soup, a small salad and local white fish, chicken or a vegetarian dish from the grill",
@@ -132,12 +132,12 @@
   ],
   "includes": [
    "Pick-up at the stop nearest to your accommodation",
-   "Boat trip on the Ribica",
+   "Boat trip on a wooden boat",
    "Visit to the Blue Cave",
    "Lunch at Kapetanova kuća: soup, a small salad and a main course from the grill (local white fish, chicken or vegetarian)"
   ],
   "meet": "Pick-up is included, at the stop nearest to where you are staying. If you stay in the Old Town, we pick you up at Pile Gate. For the Pile area it is the stop by the fire station (Vatrogasci). Write the name of your apartment or hotel in the booking form and we send you the stop and the exact time.",
-  "group": "Group tour on the wooden boat Ribica",
+  "group": "Group tour on a wooden boat",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/ribica-blue-cave-lunch.html",
   "currency": "EUR",
   "rating": null
