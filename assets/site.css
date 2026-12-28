@@ -354,6 +354,7 @@ ol.stops{list-style:none;padding:0;margin:14px 0 22px 8px;border-left:4px solid 
 @media(max-width:560px){.look-sea .tp section{padding:18px 16px}}
 .look-sea .tp section>p:last-child{margin-bottom:0}.look-sea .take{margin-top:12px}
 @media(max-width:560px){.look-sea .banner{min-height:0}}
+.stch.two{grid-template-columns:repeat(2,1fr);max-width:640px}
 
 /* route maps */
 .rmap{position:relative;border-radius:14px;overflow:hidden;background:#3184a6;aspect-ratio:6/5}
