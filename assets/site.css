@@ -345,7 +345,7 @@ ol.stops{list-style:none;padding:0;margin:14px 0 22px 8px;border-left:4px solid 
 :root[data-theme=dark] .look-sea{--sea:#12303f;--mint:#12352e;--sun:#3a2f12;--coral:#40231c;--deep:#7cc4f2;--tick:#6fd6bd}
 .look-sea .banner,.look-sea .banner img{border-radius:16px}
 .look-sea .tp section{border-radius:16px;padding:22px;margin-top:20px}.look-sea .tp section h2{color:var(--deep)}
-.look-sea .s-do,.look-sea .st3,.look-sea .s-meet{background:var(--sea)}.look-sea .st2{background:var(--sun)}.look-sea .s-in{background:var(--mint)}.look-sea .s-price{background:var(--coral)}
+.look-sea .s-do,.look-sea .st4,.look-sea .s-meet{background:var(--sea)}.look-sea .st3{background:var(--sun)}.look-sea .st2,.look-sea .s-in{background:var(--mint)}.look-sea .s-price{background:var(--coral)}
 .look-sea .tp section.st1{padding-inline:0}
 .look-sea .s-in ul{list-style:none;padding:0}.look-sea .s-in li{position:relative;padding-left:30px;margin:8px 0}.look-sea .s-in li:before{content:"✓";position:absolute;left:4px;font-weight:800;color:var(--tick)}
 .look-sea .chips span:nth-child(3n+1){background:var(--sea)}.look-sea .chips span:nth-child(3n+2){background:var(--sun)}.look-sea .chips span:nth-child(3n){background:var(--mint)}
