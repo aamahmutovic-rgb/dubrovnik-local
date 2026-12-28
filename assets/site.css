@@ -338,6 +338,23 @@ ol.stops{list-style:none;padding:0;margin:14px 0 22px 8px;border-left:4px solid 
 .lede.picked{margin:10px 0 22px;color:var(--ink,#111)}
 .stch{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.stch figure{margin:0}.stch img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}.stch figcaption{margin-top:6px;font-size:14px;line-height:1.3;font-weight:600}
 
+.only{background:#0b5fa5;color:#fff;border-radius:14px;padding:18px 20px;margin:20px 0}.only b{display:block;font:800 22px/1.2 Archivo,sans-serif}.only p{margin:6px 0 0;max-width:60ch}
+/* coloured tour page: "look": "sea" in tours.json */
+.look-sea{--sea:#dff1f8;--mint:#dcf3ec;--sun:#fff0cc;--coral:#ffe6de;--deep:#0b5fa5;--tick:#0b7a63}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .look-sea{--sea:#12303f;--mint:#12352e;--sun:#3a2f12;--coral:#40231c;--deep:#7cc4f2;--tick:#6fd6bd}}
+:root[data-theme=dark] .look-sea{--sea:#12303f;--mint:#12352e;--sun:#3a2f12;--coral:#40231c;--deep:#7cc4f2;--tick:#6fd6bd}
+.look-sea .banner,.look-sea .banner img{border-radius:16px}
+.look-sea .tp section{border-radius:16px;padding:22px;margin-top:20px}.look-sea .tp section h2{color:var(--deep)}
+.look-sea .s-do,.look-sea .st3,.look-sea .s-meet{background:var(--sea)}.look-sea .st2{background:var(--sun)}.look-sea .s-in{background:var(--mint)}.look-sea .s-price{background:var(--coral)}
+.look-sea .tp section.st1{padding-inline:0}
+.look-sea .s-in ul{list-style:none;padding:0}.look-sea .s-in li{position:relative;padding-left:30px;margin:8px 0}.look-sea .s-in li:before{content:"✓";position:absolute;left:4px;font-weight:800;color:var(--tick)}
+.look-sea .chips span:nth-child(3n+1){background:var(--sea)}.look-sea .chips span:nth-child(3n+2){background:var(--sun)}.look-sea .chips span:nth-child(3n){background:var(--mint)}
+.look-sea .take{border-radius:14px}.look-sea .tp section:has(>.take){padding-inline:0}
+.look-sea .bkh{background:var(--sea);margin:-18px -18px 0;padding:16px 18px;border-radius:14px 14px 0 0}
+@media(max-width:560px){.look-sea .tp section{padding:18px 16px}}
+.look-sea .tp section>p:last-child{margin-bottom:0}.look-sea .take{margin-top:12px}
+@media(max-width:560px){.look-sea .banner{min-height:0}}
+
 /* route maps */
 .rmap{position:relative;border-radius:14px;overflow:hidden;background:#3184a6;aspect-ratio:6/5}
 .rmap img,.rmap svg{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
