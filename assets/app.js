@@ -162,7 +162,7 @@ function initBooking(bf){
       const cut=ar.value.lastIndexOf(", "),near=hit&&String(hit.stop)===o.dataset.n;pk.className="pkbox on";pk.textContent="";
       pk.append(el("span",near?"Your nearest pick-up stop":"Your pick-up stop"),el("b",ar.value.slice(0,cut)),/\d/.test(ar.value.slice(cut+2))?el("strong",ar.value.slice(cut+2)):el("span","We send you the time with your confirmation"));
       if(!o.dataset.at)pk.append(el("span","We send you the exact meeting place with your confirmation."));
-      else if(near&&hit.walk>1500)pk.append(el("span","This is the closest stop on our route, about "+(hit.walk/1000).toFixed(1)+" km from you. Write to us in the note and we look for something closer."));
+      else if(near&&hit.walk>1500)pk.append(el("span","This is the closest stop on our route, about "+(hit.walk/1000).toFixed(1)+" km from you."+(/Hilton/.test(ar.value)?" Guests from the Ploče side meet us at Pile.":" Write to us in the note and we look for something closer.")));
       else if(near)pk.append(el("span",hit.walk<60?"Right where you are staying":"About "+Math.max(1,Math.round(hit.walk/75))+" min on foot"));
       if(o.dataset.at){const a=el("a","Show the way on foot");a.target="_blank";a.rel="noopener";a.href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+o.dataset.at+(hit?"&origin="+hit.la.toFixed(5)+","+hit.lo.toFixed(5):"");pk.append(a)}};
     const setStop=n=>{const o=n==null?null:ar.querySelector('option[data-n="'+n+'"]');ar.value=o?o.value:"";show()};
