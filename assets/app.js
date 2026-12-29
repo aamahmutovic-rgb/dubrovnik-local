@@ -139,14 +139,14 @@ function initBooking(bf){
   /* steppers, time chips and calendar */
   const ar=$("bArea"),pk=$("bPick");
   // day trips: suggest the stop nearest to the hotel or street (assets/pickups.js), show the way there on foot
-  if(ar&&pk&&ar.dataset.stops){const ho=$("bHotel"),dl=$("bHotels");let own=false;
-    const show=()=>{const o=ar.selectedOptions[0],at=o&&o.dataset.at;if(!at){pk.textContent=ar.value?"We find the best stop for you and confirm it with the time.":pk.dataset.hint;return}
-      pk.textContent="Pick-up at "+ar.value+". We confirm the exact time. ";const a=document.createElement("a");a.target="_blank";a.rel="noopener";a.textContent="Show the way on foot";
+  if(ar&&pk&&ar.dataset.stops){const ho=$("bHotel"),dl=$("bHotels"),li=+ar.dataset.stops,near=n=>{const i=DLPICK[n][li];return i<0?undefined:i};let own=false;
+    const show=()=>{const o=ar.selectedOptions[0],at=o&&o.dataset.at;if(!at){pk.textContent=o&&o.dataset.n?"Pick-up: "+ar.value+". We confirm it with your booking.":ar.value?"We find the best stop for you and confirm it with the time.":pk.dataset.hint;return}
+      pk.textContent="Pick-up: "+ar.value+". We confirm it with your booking. ";const a=document.createElement("a");a.target="_blank";a.rel="noopener";a.textContent="Show the way on foot";
       a.href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+at+(ho.value?"&origin="+encodeURIComponent(ho.value+", Dubrovnik"):"");pk.append(a)};
     const fill=()=>{if(!dl.children.length&&window.DLPICK)Object.keys(DLPICK).forEach(n=>{const o=document.createElement("option");o.value=n;dl.append(o)})};
     const norm=x=>x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[^a-z0-9]+/g," ").trim();
     const find=v=>{const q=norm(v.split(",")[0].replace(/\s+\d+\s*[a-z]?$/i,""));if(q.length<4||!window.DLPICK)return;const k=Object.keys(DLPICK);
-      const h=k.find(n=>norm(n)===q)||(q.length>5&&k.filter(n=>norm(n).startsWith(q)||norm(n).endsWith(" "+q)).reduce((a,n)=>a===""?n:DLPICK[a]===DLPICK[n]?a:null,""));return h?DLPICK[h]:undefined};
+      const h=k.find(n=>norm(n)===q)||(q.length>5&&k.filter(n=>norm(n).startsWith(q)||norm(n).endsWith(" "+q)).reduce((a,n)=>a===""?n:a!=null&&near(a)===near(n)?a:null,""));return h?near(h):undefined};
     ho.addEventListener("focus",fill);ar.addEventListener("change",()=>{own=!!ar.value;show()});
     ho.addEventListener("input",()=>{if(own)return show();const i=find(ho.value),o=i==null?null:ar.querySelector('option[data-n="'+i+'"]');ar.value=o?o.value:"";show()})}
   else if(ar&&pk){let pt={};try{pt=JSON.parse(pk.dataset.times||"{}")}catch(err){}

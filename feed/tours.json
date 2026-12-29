@@ -165,7 +165,7 @@
    "Return transport by bus",
    "Guide"
   ],
-  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35.",
+  "meet": "The pick-up stop nearest to you, between 6:20 and 7:20. The Old Town meets at Pile Gate, by the tourist office, at 6:35. Choose your stop in the booking form.",
   "group": "Group tour by bus",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/mostar-kravice.html",
   "currency": "EUR",
@@ -180,7 +180,7 @@
   "hours": 11,
   "summary": "A full day in the Bay of Kotor by road: the baroque waterfront of Perast, the walled town of Kotor and the ferry across the bay on the way home.",
   "itinerary": [
-   "Pick-up from 6:20 at the stop nearest to you",
+   "Pick-up from 5:45 at the stop nearest to you",
    "Border crossing into Montenegro",
    "The road around the Bay of Kotor",
    "Perast, with time to cross to Our Lady of the Rocks",
@@ -191,7 +191,7 @@
    "Return transport by minibus",
    "Guide"
   ],
-  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35, Župa (Kupari, Srebreno, Mlini, Plat) about 7:00.",
+  "meet": "The pick-up stop nearest to you, between 5:45 and 6:45. The Old Town meets at Pile Gate, by the tourist office, at 6:10. Choose your stop in the booking form.",
   "group": "Small group by minibus",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/montenegro-kotor-perast.html",
   "currency": "EUR",
@@ -206,7 +206,7 @@
   "hours": 8,
   "summary": "Marco Polo's island town and the walls of Ston in one day, with a wine tasting at a local winery.",
   "itinerary": [
-   "Leave Dubrovnik at 8:00",
+   "Pick-up from 7:20 at the stop nearest to you",
    "Stop in Ston: the walls and salt pans",
    "Wine tasting at a local winery",
    "Korčula old town",
@@ -217,7 +217,7 @@
    "Guide",
    "Wine tasting at a local winery"
   ],
-  "meet": "Hotel pickup",
+  "meet": "The pick-up stop nearest to you, between 7:20 and 8:20. The Old Town meets at Pile Gate, by the tourist office, at 7:35. Choose your stop in the booking form.",
   "group": "Up to 16",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/korcula-ston.html",
   "currency": "EUR",
@@ -514,7 +514,7 @@
   "hours": 11.5,
   "summary": "See the Bay of Kotor the way it was meant to be seen, from the water: a boat cruise with a stop at Our Lady of the Rocks, then three hours in Kotor.",
   "itinerary": [
-   "Pick-up from 6:20 at the stop nearest to you, then the drive to Montenegro",
+   "Pick-up from 5:45 at the stop nearest to you, then the drive to Montenegro",
    "Board the boat in the bay, before Perast",
    "Cruise the Bay of Kotor from the open deck",
    "Stop on the island of Our Lady of the Rocks",
@@ -529,7 +529,7 @@
    "A drink on board",
    "English-speaking guide"
   ],
-  "meet": "The pick-up stop nearest to you: Lapad and Babin Kuk about 6:20, Pile Gate by the tourist office at 6:30 for the Old Town, Gruž about 6:35, Župa (Kupari, Srebreno, Mlini, Plat) about 7:00.",
+  "meet": "The pick-up stop nearest to you, between 5:45 and 6:45. The Old Town meets at Pile Gate, by the tourist office, at 6:10. Choose your stop in the booking form.",
   "group": "Group tour",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/montenegro-boat.html",
   "currency": "EUR",
