@@ -363,8 +363,8 @@
   "cat": "boat",
   "price": 25,
   "child": 0,
-  "hours": 2,
-  "summary": "Wooden sailing boat past Lokrum and the walls at golden hour.",
+  "hours": 1,
+  "summary": "One hour on a wooden sailing boat past Lokrum and the city walls at golden hour, with a glass of local wine.",
   "itinerary": [
    "Leave the Old Port at sunset",
    "Sail around Lokrum",
@@ -377,6 +377,58 @@
   "meet": "Old Port",
   "group": "Up to 20",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-sail.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "sunset-van",
+  "title": "Sunset van tour to Mount Srđ with wine",
+  "cat": "adv",
+  "price": 25,
+  "child": 0,
+  "hours": 1.25,
+  "summary": "A small-group van tour up Mount Srđ for the sunset, with a guide and a bottle of wine opened at the top. 1 hour and 15 minutes, €25 per person.",
+  "itinerary": [
+   "Meet your guide at Pile, next to the Old Town",
+   "Drive up Mount Srđ",
+   "A bottle of wine is opened at the top",
+   "Watch the sunset over the sea and the islands",
+   "Drive back down to Pile after the sunset"
+  ],
+  "includes": [
+   "Van and driver",
+   "Guide",
+   "Wine on Mount Srđ"
+  ],
+  "meet": "Pile, at the main western entrance to the Old Town.",
+  "group": "Up to 8 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-van.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "sunset-van-private",
+  "title": "Private sunset van tour to Mount Srđ",
+  "cat": "adv",
+  "price": 90,
+  "child": 0,
+  "hours": 1.25,
+  "summary": "The van, the guide and a bottle of wine on Mount Srđ, only for your group. €90 for up to 8 guests, with pick-up in Lapad or Babin Kuk if you like.",
+  "itinerary": [
+   "We pick you up at Pile, in Lapad or in Babin Kuk",
+   "Drive up Mount Srđ",
+   "A bottle of wine is opened at the top",
+   "Watch the sunset over the sea and the islands",
+   "Drive back down, and we drop you off in town if you like"
+  ],
+  "includes": [
+   "Private van and driver",
+   "Guide",
+   "A bottle of wine on Mount Srđ"
+  ],
+  "meet": "Pile, next to the Old Town. We can also pick you up in Lapad or Babin Kuk and drop you off in town afterwards.",
+  "group": "Private, up to 8 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/sunset-van-private.html",
   "currency": "EUR",
   "rating": null
  },
