@@ -372,6 +372,45 @@ footer .org{font-size:12px;opacity:.6}footer .org a{text-decoration:none}
 .pkgeo{min-height:44px;border:1.5px solid #111418;border-radius:12px;background:#fff;color:#111418;font:700 15px Inter,sans-serif;cursor:pointer}
 .pkbox{background:#f4f1ea;color:#444;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45}.pkbox.on{background:#111418;color:#fff}.pkbox.on>*{display:block}.pkbox.on b{font-size:18px;line-height:1.25;margin-top:2px}.pkbox.on strong{font-size:30px;line-height:1.2}.pkbox.on a{color:#fff;text-decoration:underline;padding:8px 0 2px;font-weight:700}
 
+/* the day as a route, island by island: a "story" entry with "trail" in tours.json, see trail() in build.py. Colours come from the page "look", with fallbacks */
+.hop{display:flex;align-items:center;gap:8px;margin:18px 0 4px;font-weight:700;font-size:15px}
+.hop a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sea,var(--chip));border-radius:999px;padding:5px 14px 5px 5px;white-space:nowrap}
+.hop a:hover{text-decoration:underline}
+.hop b{width:26px;height:26px;border-radius:50%;background:var(--deep,var(--blue));color:var(--bg);font-size:14px;line-height:26px;text-align:center}
+.hop i{flex:1 1 12px;max-width:64px;border-top:3px dashed var(--sea-line,var(--line))}
+.trail{list-style:none;margin:22px 0 0;padding:0!important;position:relative}
+.trail::before{content:"";position:absolute;left:18px;top:14px;bottom:14px;border-left:3px dashed var(--sea-line,var(--line))}
+.trail>li{position:relative;padding-left:58px;margin:0}
+.trail .leg{padding-top:18px;padding-bottom:18px;font-size:15px;font-weight:700;color:var(--mut)}
+.trail .leg::before{content:"";position:absolute;left:11px;top:50%;margin-top:-9px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:3px solid var(--deep,var(--blue))}
+.trail .leg:first-child{padding-top:0}.trail .leg:first-child::before{top:0;margin-top:3px}
+.trail .leg:last-child{padding-bottom:0}.trail .leg:last-child::before{top:auto;bottom:0;margin:0 0 3px}
+.trail .num{position:absolute;left:0;top:-4px;width:39px;height:39px;border-radius:50%;background:var(--deep,var(--blue));color:var(--bg);font:800 18px/39px Archivo,Inter,sans-serif;text-align:center;box-shadow:0 0 0 5px var(--bg)}
+.trail .sth{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.trail h3{font-size:clamp(24px,3vw,30px);color:var(--deep,inherit)}
+.trail .dur{background:var(--sea,var(--chip));border-radius:999px;padding:3px 12px;font-size:14px;font-weight:700}
+.trail .tline{margin:4px 0 0;font-weight:600;color:var(--mut)}
+.trail .stop>p{max-width:68ch;line-height:1.65}
+.tph{display:grid;gap:8px;margin:14px 0 4px}
+.tph figure{margin:0;position:relative;overflow:hidden;border-radius:12px;aspect-ratio:3/2}
+.tph img{display:block;width:100%;height:100%;object-fit:cover}
+.tph figcaption{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);background:#0009;color:#fff;font-size:13px;font-weight:600;line-height:1.3;padding:3px 9px;border-radius:8px}
+.tph.n1 figure{aspect-ratio:16/9}
+.tph.n2,.tph.n4{grid-template-columns:1fr 1fr}
+.tph.n3{grid-template-columns:1.9fr 1fr;grid-template-rows:1fr 1fr}
+.tph.n3 figure{aspect-ratio:auto;min-height:0}
+.tph.n3 figure:first-child{grid-row:span 2;aspect-ratio:4/3}
+.tph.n3 figure:not(:first-child) img{position:absolute;left:0;top:0}
+.trail .pts{list-style:none;margin:12px 0 0;padding:0!important;display:grid;gap:8px}
+.trail .pts li{position:relative;padding-left:20px;max-width:68ch;line-height:1.55}
+.trail .pts li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--deep,var(--blue))}
+@media(max-width:560px){.hop{display:none}.trail::before{left:13px}.trail>li{padding-left:40px}
+.trail .num{width:30px;height:30px;font-size:15px;line-height:30px;top:-1px;box-shadow:0 0 0 4px var(--bg)}.trail .leg::before{left:6px}
+.tph.n3{grid-template-columns:1fr 1fr;grid-template-rows:auto}.tph.n3 figure,.tph.n3 figure:first-child{aspect-ratio:3/2}.tph.n3 figure:first-child{grid-column:span 2;grid-row:auto}.tph.n2 figure,.tph.n3 figure:not(:first-child){aspect-ratio:4/3}.tph figcaption{font-size:12px;left:6px;bottom:6px}}
+/* sliding row of tours at the foot of a tour page with a "look" */
+.mored{margin-top:56px}.mored .car{margin-top:18px}
+@media(max-width:560px){.mored .carnav{display:none}}
+
 /* route maps */
 .rmap{position:relative;border-radius:14px;overflow:hidden;background:#3184a6;aspect-ratio:6/5}
 .rmap img,.rmap svg{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
