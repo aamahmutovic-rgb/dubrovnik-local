@@ -138,17 +138,61 @@ function initBooking(bf){
   bf.addEventListener("input",upd);
   /* steppers, time chips and calendar */
   const ar=$("bArea"),pk=$("bPick");
-  // day trips: suggest the stop nearest to the hotel or street (assets/pickups.js), show the way there on foot
-  if(ar&&pk&&ar.dataset.stops){const ho=$("bHotel"),dl=$("bHotels"),li=+ar.dataset.stops,near=n=>{const i=DLPICK[n][li];return i<0?undefined:i};let own=false;
-    const show=()=>{const o=ar.selectedOptions[0],at=o&&o.dataset.at;if(!at){pk.textContent=o&&o.dataset.n?"Pick-up: "+ar.value+". We confirm it with your booking.":ar.value?"We find the best stop for you and confirm it with the time.":pk.dataset.hint;return}
-      pk.textContent="Pick-up: "+ar.value+". We confirm it with your booking. ";const a=document.createElement("a");a.target="_blank";a.rel="noopener";a.textContent="Show the way on foot";
-      a.href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+at+(ho.value?"&origin="+encodeURIComponent(ho.value+", Dubrovnik"):"");pk.append(a)};
-    const fill=()=>{if(!dl.children.length&&window.DLPICK)Object.keys(DLPICK).forEach(n=>{const o=document.createElement("option");o.value=n;dl.append(o)})};
+  // day trips: the guest writes a hotel or address, or shares the location, and gets the nearest stop. assets/pickups.js has the walking distances, made by tools/make_pickups.py
+  if(ar&&pk&&ar.dataset.stops){const ho=$("bHotel"),sg=$("bSug"),gb=$("bGeo"),li=+ar.dataset.stops,first=pk.textContent;let A=null,loading=null,hit=null,own=false;
     const norm=x=>x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[^a-z0-9]+/g," ").trim();
-    const find=v=>{const q=norm(v.split(",")[0].replace(/\s+\d+\s*[a-z]?$/i,""));if(q.length<4||!window.DLPICK)return;const k=Object.keys(DLPICK);
-      const h=k.find(n=>norm(n)===q)||(q.length>5&&k.filter(n=>norm(n).startsWith(q)||norm(n).endsWith(" "+q)).reduce((a,n)=>a===""?n:a!=null&&near(a)===near(n)?a:null,""));return h?near(h):undefined};
-    ho.addEventListener("focus",fill);ar.addEventListener("change",()=>{own=!!ar.value;show()});
-    ho.addEventListener("input",()=>{if(own)return show();const i=find(ho.value),o=i==null?null:ar.querySelector('option[data-n="'+i+'"]');ar.value=o?o.value:"";show()})}
+    const DROP=/^(ulica|ul|street|st|dubrovnik|croatia|hrvatska|apartment|apartments|20000|20207)$/;
+    const mk=(label,town,num,v)=>({label,town,num,la:42.5+v[0]/1e5,lo:17.8+v[1]/1e5,stop:v[2+2*li],walk:v[3+2*li]*10});
+    const prep=()=>{const p=window.DLPICK;A={pts:[],st:[]};
+      for(const n in p.near){const x=mk(n,"","",p.near[n].split(",").map(Number));x.k=norm(n);A.pts.push(x)}
+      for(const n in p.addr){const [s,t]=n.split("|"),st={label:s,town:t,k:norm(s),kt:norm(t),h:p.addr[n].split(";").map(r=>{const c=r.split(",");return mk(s+" "+c[0],t,c[0],c.slice(1).map(Number))})};A.st.push(st)}};
+    const load=()=>A?Promise.resolve():loading||(loading=new Promise((ok,no)=>{const s=document.createElement("script");s.src=ar.dataset.src;s.onload=()=>{prep();ok()};s.onerror=()=>{loading=null;no()};document.head.append(s)}));
+    // every word typed has to start a word of the name
+    const fits=(ws,k)=>{const w=k.split(" ");return ws.every(q=>w.some(x=>x.startsWith(q)))};
+    const search=v=>{const all=norm(v).split(" ").filter(Boolean),num=all.length>1&&all.find((w,i)=>i&&/^\d{1,3}[a-z]?$/.test(w)),raw=all.filter(w=>!DROP.test(w)),ws=raw.length?raw:all,o=[];if(ws.join("").length<3)return o;
+      const q=ws.join(" ");A.pts.forEach(p=>{if(fits(ws,p.k))o.push([p.k===norm(v)?0:p.k.replace(/^hotel /,"").startsWith(q)?2:4,p])});
+      const w2=num?ws.filter(w=>w!==num):ws;if(w2.length)A.st.forEach(s=>{if(!fits(w2,s.k+" "+s.kt)||!w2.some(w=>(" "+s.k).includes(" "+w)))return;const ex=s.k===w2.join(" ")?1:3;
+        if(num){const n=num.toUpperCase(),h=s.h.find(x=>x.num===n)||s.h.find(x=>parseInt(x.num)===parseInt(n));if(h)o.push([ex,h])}
+        else{const same=s.h.every(x=>x.stop===s.h[0].stop);o.push([ex,same?Object.assign({},s.h[s.h.length>>1],{label:s.label}):{label:s.label,town:s.town,street:1}])}});
+      return o.sort((a,b)=>a[0]-b[0]||a[1].label.length-b[1].label.length).map(x=>x[1])};
+    const hide=()=>{sg.hidden=true;ho.setAttribute("aria-expanded","false")};
+    const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+    const say=t=>{pk.className="pkbox";pk.textContent=t};
+    const show=()=>{const o=ar.selectedOptions[0];if(!ar.value)return say(first);if(!o.dataset.n)return say("Send your booking as it is. We find the best stop for you and send it with the time.");
+      const cut=ar.value.lastIndexOf(", "),near=hit&&String(hit.stop)===o.dataset.n;pk.className="pkbox on";pk.textContent="";
+      pk.append(el("span",near?"Your nearest pick-up stop":"Your pick-up stop"),el("b",ar.value.slice(0,cut)),el("strong",ar.value.slice(cut+2)));
+      if(near&&hit.walk>1500)pk.append(el("span","This is the closest stop on our route, about "+(hit.walk/1000).toFixed(1)+" km from you. Write to us in the note and we look for something closer."));
+      else if(near)pk.append(el("span",hit.walk<60?"Right where you are staying":"About "+Math.max(1,Math.round(hit.walk/75))+" min on foot"));
+      if(o.dataset.at){const a=el("a","Show the way on foot");a.target="_blank";a.rel="noopener";a.href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+o.dataset.at+(hit?"&origin="+hit.la.toFixed(5)+","+hit.lo.toFixed(5):"");pk.append(a)}};
+    const setStop=n=>{const o=n==null?null:ar.querySelector('option[data-n="'+n+'"]');ar.value=o?o.value:"";show()};
+    const take=p=>{hide();if(p.street){ho.value=p.label+" ";ho.focus();say("Add the house number in "+p.label+", so that we find the right stop.");return}
+      own=false;hit=p;ho.value=p.label+(p.town&&p.town!=="Dubrovnik"?", "+p.town:"");setStop(p.stop)};
+    const near=(la,lo)=>{let b=null,bd=1e9;const f=p=>{const d=Math.hypot((p.la-la)*111132,(p.lo-lo)*81880);if(d<bd){bd=d;b=p}};A.pts.forEach(f);A.st.forEach(s=>s.h.forEach(f));return[b,bd]};
+    const place=(la,lo,text)=>{const [b,d]=near(la,lo);own=false;hide();
+      if(!b||d>700){hit=null;ar.value="";return say("That place is outside our pick-up area. Write the hotel or address where you are staying.")}
+      const at="("+la.toFixed(5)+", "+lo.toFixed(5)+")";hit={la,lo,at,stop:b.stop,walk:b.walk+d};ho.value=text+"near "+b.label+" "+at;setStop(b.stop)};
+    const typed=()=>{if(!A)return;const v=ho.value;if(hit&&hit.at&&v.includes(hit.at))return;const c=v.match(/(?:@|q=|!3d|^|[(\s])(4[23]\.\d{3,})(?:,|%2C|!4d)\s*(1[78]\.\d{3,})/);
+      if(c)return place(+c[1],+c[2],"");
+      if(!own){hit=null;ar.value=""}
+      const r=search(v),top=r.slice(0,6);sg.textContent="";
+      top.forEach(p=>{const b=el("button",p.label);b.type="button";b.setAttribute("role","option");if(p.town)b.append(el("span",p.town));b.addEventListener("click",()=>take(p));sg.append(b)});
+      sg.hidden=!top.length;ho.setAttribute("aria-expanded",String(!!top.length));
+      if(own)return;
+      // no need to tap when there is one clear answer
+      const q=norm(v),ex=r.filter(p=>!p.street&&(p.k===q||norm(p.label)===q||norm(p.label+" "+p.town)===q)),sure=ex.length&&ex.every(p=>p.stop===ex[0].stop)?ex[0]:null;
+      if(sure){hit=sure;if(top.length===1)hide();return setStop(sure.stop)}
+      say(norm(v).length<3?first:top.length?"Tap your place in the list and we show your stop.":"We do not have this place in our list. Try the street and house number, share your location, or send the booking as it is and we find the stop for you.")};
+    const need=()=>load().then(typed).catch(()=>say("Write where you are staying. We find the nearest stop and send it with the time."));
+    ho.addEventListener("focus",()=>load().catch(()=>{}));ho.addEventListener("input",need);
+    ho.addEventListener("keydown",ev=>{const b=[...sg.children];if(ev.key==="Escape")hide();else if(ev.key==="ArrowDown"&&b[0]&&!sg.hidden){ev.preventDefault();b[0].focus()}else if(ev.key==="Enter"&&b[0]&&!sg.hidden){ev.preventDefault();b[0].click()}});
+    sg.addEventListener("keydown",ev=>{const e=document.activeElement;if(ev.key==="ArrowDown"&&e.nextSibling){ev.preventDefault();e.nextSibling.focus()}else if(ev.key==="ArrowUp"){ev.preventDefault();(e.previousSibling||ho).focus()}else if(ev.key==="Escape"){hide();ho.focus()}});
+    document.addEventListener("click",ev=>{if(!ev.target.closest(".pkf"))hide()});
+    ar.addEventListener("change",()=>{own=!!ar.value;if(!own&&hit)setStop(hit.stop);else show()});
+    const noGeo=c=>say(c===1?"Your phone did not share the location. Allow it in the browser settings, or write your hotel or address above.":"We could not get your location. Write your hotel or address above.");
+    gb.addEventListener("click",()=>{if(!navigator.geolocation)return noGeo(0);say("Finding you...");
+      navigator.geolocation.getCurrentPosition(g=>load().then(()=>place(g.coords.latitude,g.coords.longitude,"My location, ")).catch(()=>noGeo(0)),x=>noGeo(x.code),{enableHighAccuracy:true,timeout:15000,maximumAge:60000})});
+    // a booking without a stop still goes through, the agency finds the stop
+    bf.addEventListener("submit",()=>{hide();if(!ar.value){ar.value="to be confirmed";show()}},true)}
   else if(ar&&pk){let pt={};try{pt=JSON.parse(pk.dataset.times||"{}")}catch(err){}
     ar.addEventListener("change",()=>{const t=pt[ar.value];pk.textContent=t?"Pick-up in "+ar.value+" at about "+t+". We send you the exact stop when we confirm.":pk.dataset.hint})}
   const fire=()=>bf.dispatchEvent(new Event("input",{bubbles:true}));
