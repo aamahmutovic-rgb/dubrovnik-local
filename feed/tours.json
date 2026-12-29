@@ -275,6 +275,31 @@
   "rating": null
  },
  {
+  "id": "walls-and-wars",
+  "title": "Walls and Wars: guided walk on the city walls",
+  "cat": "walk",
+  "price": 25,
+  "child": 0,
+  "hours": 2,
+  "summary": "Two hours on the city walls with a licensed local guide: the full circuit, the towers and forts, and the wars the walls were built for, from the Middle Ages to the siege of 1991. €25 per person, walls ticket not included.",
+  "itinerary": [
+   "Meet your guide at Pile Gate and enter the walls",
+   "Fort Bokar, with the view across to Fort Lovrijenac",
+   "The sea walls, high above the rocks and the open sea",
+   "Fort St. John and the Old Port",
+   "The land walls above the roofs of the Old Town, and the story of the siege of 1991",
+   "Minčeta Tower, the highest point of the walls"
+  ],
+  "includes": [
+   "Licensed local guide"
+  ],
+  "meet": "Pile Gate, by the Big Onofrio Fountain",
+  "group": "Group tour",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/walls-and-wars.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
   "id": "shore-walls-cable-car",
   "title": "Shore excursion: walls, Old Town and cable car",
   "cat": "shore",
@@ -456,6 +481,33 @@
   "meet": "Port of Gruž",
   "group": "Up to 12 per boat",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/private-sunset-cruise.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "karaka-sunset-cruise",
+  "title": "Sunset cruise on the Karaka, a replica of a 16th-century ship",
+  "cat": "boat",
+  "price": 45,
+  "child": 0,
+  "hours": 1.25,
+  "summary": "An hour and a quarter under the city walls at sunset on the Karaka, a replica of a 16th-century merchant ship, with a glass of sparkling wine and a host who tells the stories of the town. Adults only, €45 per person.",
+  "itinerary": [
+   "Board the Karaka at the Old Town port",
+   "A welcome glass of sparkling wine",
+   "Sail along the city walls and the forts, seen from the sea",
+   "Watch the sun go down over the Adriatic",
+   "Back in port after 1 hour and 15 minutes"
+  ],
+  "includes": [
+   "Cruise of 1 hour and 15 minutes on the Karaka",
+   "Welcome drink: a glass of sparkling wine",
+   "Host on board, a live guide",
+   "WiFi and a toilet on board"
+  ],
+  "meet": "Old Town port (the Old Port). Boarding closes 5 minutes before the start.",
+  "group": "Adults only, from 16 years",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/karaka-sunset-cruise.html",
   "currency": "EUR",
   "rating": null
  },
@@ -884,6 +936,34 @@
   "meet": "Anywhere in Dubrovnik: we pick you up where you are, also right in front of your cruise ship",
   "group": "Shared or private",
   "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/tuk-tuk-tour.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "buggy-srd",
+  "title": "Self-drive buggy tour on Mount Srđ",
+  "cat": "adv",
+  "price": 40,
+  "child": 20,
+  "hours": 0.5,
+  "summary": "Drive an automatic Can-Am Maverick buggy on the off-road trails of Mount Srđ, right above the Old Town. A guide leads the convoy and stops at the viewpoints. 30 minutes, from €40 per person.",
+  "itinerary": [
+   "Meet at the upper cable car station on Mount Srđ",
+   "Safety briefing of 5 to 10 minutes, and a helmet for everyone",
+   "Follow your guide in a convoy on the off-road trails",
+   "Stops at viewpoints over the Old Town and the sea",
+   "Back at the cable car station after about 30 minutes"
+  ],
+  "includes": [
+   "Can-Am Maverick buggy with automatic gears, for 2 or 4 people",
+   "Helmet for every driver and passenger",
+   "Guide who leads the convoy",
+   "Safety briefing",
+   "Stops at panoramic viewpoints"
+  ],
+  "meet": "Upper cable car station on Mount Srđ, next to the Panorama restaurant. Come 10 minutes early for the safety briefing.",
+  "group": "Guided convoy",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/buggy-srd.html",
   "currency": "EUR",
   "rating": null
  },

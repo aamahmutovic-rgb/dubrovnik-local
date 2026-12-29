@@ -123,8 +123,10 @@ function initBooking(bf){
   $("bDate").min=tmr;if(!$("bDate").value)$("bDate").value=tmr;
   // tours that run only on some weekdays or part of the year ("days", 0 = Sunday, and "season" in tours.json): start on the first day that runs
   const days=d.days?d.days.split(",").map(Number):null,season=d.season?d.season.split(","):null;
-  const off=x=>{const md=String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");return days&&!days.includes(x.getDay())||season&&(md<season[0]||md>season[1])};
-  if(days||season){const a=$("bDate").value.split("-"),x=new Date(+a[0],+a[1]-1,+a[2]);while(off(x))x.setDate(x.getDate()+1);
+  // "schedule" in tours.json ([[first "MM-DD", last "MM-DD", weekdays or null, [start times]], ...]): the days a tour runs and its start times in each part of the year
+  const sched=d.sched?JSON.parse(d.sched):null,srow=x=>{const md=String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");return sched.find(r=>md>=r[0]&&md<=r[1]&&(!r[2]||r[2].includes(x.getDay())))};
+  const off=x=>{const md=String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");return days&&!days.includes(x.getDay())||season&&(md<season[0]||md>season[1])||sched&&!srow(x)};
+  if(days||season||sched){const a=$("bDate").value.split("-"),x=new Date(+a[0],+a[1]-1,+a[2]);while(off(x))x.setDate(x.getDate()+1);
     $("bDate").value=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
   let price=+d.price,tiers=[];try{tiers=JSON.parse(d.tiers||"[]")}catch(err){}
   const pct=(+d.dep||20)/100,maxG=tiers.length?tiers[tiers.length-1][0]:0;
@@ -203,7 +205,11 @@ function initBooking(bf){
   const tw=$("bTimes");if(tw)tw.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{tw.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("bTime").value=b.textContent}));
   // tours that follow the sun: "early" is the afternoon start that moves when the sun sets before 19:00, bSun is a start counted back from the sunset
   const hm=m=>Math.floor(m/60)+":"+String(m%60).padStart(2,"0");
-  const sunTimes=()=>{const v=$("bDate").value,sb=$("bSun");if(!v||!(sb||tw&&tw.dataset.early))return;const s=sunsetMin(v);
+  // start times that depend on the date: those of the day's "schedule" row, and with data-sun (minutes, "until_sunset" in tours.json) none later than that long before the sunset
+  const dayTimes=()=>{const v=$("bDate").value;if(!v||!tw||!(sched||tw.dataset.sun))return;const a=v.split("-"),r=sched&&srow(new Date(+a[0],+a[1]-1,+a[2])),lim=tw.dataset.sun?sunsetMin(v)-tw.dataset.sun:1e9,bs=[...tw.querySelectorAll("button")];
+    bs.forEach(b=>{const p=b.textContent.split(":");b.hidden=!!r&&!r[3].includes(b.textContent)||p[0]*60+ +p[1]>lim});
+    const on=bs.find(b=>b.classList.contains("on"));if(!on||on.hidden){const f=bs.find(b=>!b.hidden);if(f)f.click()}};
+  const sunTimes=()=>{dayTimes();const v=$("bDate").value,sb=$("bSun");if(!v||!(sb||tw&&tw.dataset.early))return;const s=sunsetMin(v);
     if(sb){const t=hm(Math.round((s-sb.dataset.before)/15)*15);$("bTime").value=t;sb.textContent="On your date: start at "+t+", sunset at "+hm(Math.round(s))+"."}
     if(tw&&tw.dataset.early){const [late,early]=tw.dataset.early.split(","),hide=s<1140?late:early,show=s<1140?early:late;
       tw.querySelectorAll("button").forEach(b=>{b.hidden=b.textContent===hide});
