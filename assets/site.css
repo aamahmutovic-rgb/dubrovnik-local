@@ -363,6 +363,9 @@ ol.stops{list-style:none;padding:0;margin:14px 0 22px 8px;border-left:4px solid 
 .tro.uber{border-top-color:var(--ink)}.tro h3{margin:0}.trp{margin:8px 0 2px}.trp b{font:800 26px/1.2 Archivo,sans-serif}.trp span{color:var(--mut)}
 .trb{font-weight:600;margin:4px 0 0}.tro ul{margin:12px 0 18px;padding-left:20px;flex:1}.tro li{margin:6px 0}.tro .btn{width:100%}
 
+/* small footer link for organisers of events */
+footer .org{font-size:12px;opacity:.6}footer .org a{text-decoration:none}
+
 /* route maps */
 .rmap{position:relative;border-radius:14px;overflow:hidden;background:#3184a6;aspect-ratio:6/5}
 .rmap img,.rmap svg{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
