@@ -455,7 +455,7 @@
   "id": "sea-kayak",
   "title": "Sea kayak around the walls and Lokrum",
   "cat": "kayak",
-  "price": 40,
+  "price": 35,
   "child": 0,
   "hours": 3,
   "summary": "Paddle from Pile along the city walls, take a half-hour break at Betina Cave and go all the way around Lokrum, with a sea cave on the way. Small groups in double kayaks.",
@@ -479,12 +479,12 @@
  },
  {
   "id": "sunset-kayak",
-  "title": "Sunset kayak around the walls and Lokrum",
+  "title": "Sunset kayak around the walls with a glass of wine",
   "cat": "kayak",
-  "price": 49,
+  "price": 45,
   "child": 35,
   "hours": 2.5,
-  "summary": "The same route under the walls, to Betina Cave and around Lokrum, timed so that you are on the water when the sun goes down. We start 2 hours before sunset.",
+  "summary": "The same route under the walls, to Betina Cave and around Lokrum, with a glass of wine and timed so that you are on the water when the sun goes down. We start 2 hours before sunset.",
   "itinerary": [
    "Meet your guide at Pile Park, then a short briefing and paddling lesson",
    "Paddle along the city walls, with a stop on the water in front of the Old Town for a little history",
@@ -495,7 +495,8 @@
   "includes": [
    "Double kayak, paddles and life jacket",
    "Guide, with stories about the Old Town",
-   "Drinking water"
+   "Drinking water",
+   "A glass of wine"
   ],
   "meet": "Pile Park, just outside Pile Gate, the main western entrance to the Old Town. We walk down together to the cove below Fort Lovrijenac, where the kayaks are.",
   "group": "Up to 10 double kayaks",
