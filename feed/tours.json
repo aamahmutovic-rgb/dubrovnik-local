@@ -94,14 +94,14 @@
   "cat": "boat",
   "price": 65,
   "child": 45.5,
-  "hours": 7,
-  "summary": "Three islands in one relaxed day, Lopud, Šipan and Koločep, on a large double-deck boat with lunch cooked on board. Every day from 10:00 to 17:00.",
+  "hours": 8,
+  "summary": "Three islands in one relaxed day, Lopud, Šipan and Koločep, on a large double-deck boat with lunch cooked on board. Every day from 10:00 to 18:00.",
   "itinerary": [
    "Pickup in town and departure from Dubrovnik at 10:00",
    "Lopud, about 3 hours: pine forest, the botanical garden or sandy Šunj beach",
    "Šipan, about 1 hour, the island of olive groves, then lunch on board",
    "Koločep, about 45 minutes",
-   "Back in Dubrovnik by 17:00"
+   "Back in Dubrovnik by 18:00"
   ],
   "includes": [
    "Guided tour in English, Spanish and French",
@@ -122,19 +122,19 @@
   "price": 70,
   "child": 50,
   "hours": 8,
-  "summary": "A full day on a wooden boat: about 3 hours on Lopud, an hour on Koločep, the Blue Cave, and a grilled lunch at Captain's House on the island of Šipan. From 9:00 to 17:00, pick-up included.",
+  "summary": "A full day on a wooden boat: about 3 hours on Lopud, a grilled lunch at Captain's House on the island of Šipan, an hour on Koločep and the Blue Cave. From 9:00 to 17:00, pick-up included.",
   "itinerary": [
    "Pick-up at the stop nearest to you, then a 9:00 start by boat",
-   "Koločep, about 1 hour",
-   "Visit to the Blue Cave, when the sea allows",
    "Lopud, about 3 hours, with the option of a golf buggy ride across the island",
    "Šipan, about 1 hour, with lunch at Captain's House: soup, a small salad and local white fish, chicken or a vegetarian dish from the grill",
+   "Koločep, about 1 hour",
+   "Visit to the Blue Cave, when the sea allows",
    "Back in Dubrovnik at 17:00"
   ],
   "includes": [
    "Pick-up at the stop nearest to your accommodation",
    "Boat trip on a wooden boat",
-   "Stops on Lopud (about 3 hours), Koločep (1 hour) and Šipan (1 hour)",
+   "Stops on Lopud (about 3 hours), Šipan (1 hour) and Koločep (1 hour)",
    "Visit to the Blue Cave",
    "Lunch at Captain's House on Šipan: soup, a small salad and a main course from the grill (local white fish, chicken or vegetarian)"
   ],
@@ -229,18 +229,18 @@
   "price": 60,
   "child": 0,
   "hours": 6,
-  "summary": "A day on the Elaphiti Islands on a small wooden boat, with up to about 20 guests. Lopud, Koločep and Šipan, and lunch on board cooked by the captain himself. From 10:00 to 16:00.",
+  "summary": "A day on the Elaphiti Islands on a small wooden boat, with up to about 20 guests. Lopud, Šipan and Koločep, and lunch on board cooked by the captain himself. From 10:00 to 16:00.",
   "itinerary": [
    "Departure at 10:00, with pick-up possible",
    "Lopud, about 3 hours, with the option of a golf buggy ride across the island",
-   "Koločep, about 1 hour",
    "Šipan, about 1 hour",
+   "Koločep, about 1 hour",
    "Lunch on board, cooked by the captain",
    "Back at 16:00"
   ],
   "includes": [
    "Boat trip on a small wooden boat",
-   "Stops on Lopud (about 3 hours), Koločep (1 hour) and Šipan (1 hour)",
+   "Stops on Lopud (about 3 hours), Šipan (1 hour) and Koločep (1 hour)",
    "Lunch on board, cooked by the captain"
   ],
   "meet": "The boat leaves at 10:00. Pick-up is possible: write where you are staying in the booking form, and we confirm your pick-up point and time together with the booking.",
