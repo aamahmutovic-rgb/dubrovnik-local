@@ -121,6 +121,10 @@ function initBooking(bf){
   const dt=new Date();dt.setDate(dt.getDate()+1);
   const tmr=dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0");
   $("bDate").min=tmr;if(!$("bDate").value)$("bDate").value=tmr;
+  // tours that run only on some weekdays ("days" in tours.json, 0 = Sunday): start on the first one that runs
+  const days=d.days?d.days.split(",").map(Number):null;
+  if(days){const a=$("bDate").value.split("-"),x=new Date(+a[0],+a[1]-1,+a[2]);while(!days.includes(x.getDay()))x.setDate(x.getDate()+1);
+    $("bDate").value=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
   let price=+d.price,tiers=[];try{tiers=JSON.parse(d.tiers||"[]")}catch(err){}
   const pct=(+d.dep||20)/100,maxG=tiers.length?tiers[tiers.length-1][0]:0;
   const over=()=>group&&maxG&&(+$("bAd").value||0)>maxG;
@@ -171,7 +175,7 @@ function initBooking(bf){
     const draw=()=>{const y=view.getFullYear(),m=view.getMonth(),first=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),sel=$("bDate").value;
       let h='<div class="calh"><button type="button" data-m="-1" aria-label="Previous month">‹</button><b>'+MN[m]+" "+y+'</b><button type="button" data-m="1" aria-label="Next month">›</button></div><div class="calg">';
       ["Mo","Tu","We","Th","Fr","Sa","Su"].forEach(w=>h+="<i>"+w+"</i>");for(let i=0;i<first;i++)h+="<span></span>";
-      for(let dd=1;dd<=n;dd++){const x=new Date(y,m,dd),v=iso(x);h+='<button type="button" data-d="'+v+'"'+(x<minD||closed.some(c=>v>=c[0]&&v<=c[1])?" disabled":"")+(v===sel?' class="on"':"")+">"+dd+"</button>"}
+      for(let dd=1;dd<=n;dd++){const x=new Date(y,m,dd),v=iso(x);h+='<button type="button" data-d="'+v+'"'+(x<minD||days&&!days.includes(x.getDay())||closed.some(c=>v>=c[0]&&v<=c[1])?" disabled":"")+(v===sel?' class="on"':"")+">"+dd+"</button>"}
       cal.innerHTML=h+"</div>"};
     const open=o=>{cal.hidden=!o;db.setAttribute("aria-expanded",o?"true":"false");if(o)draw()};
     db.addEventListener("click",()=>open(cal.hidden));
