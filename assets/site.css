@@ -39,7 +39,7 @@ header.site .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
 .faces{display:flex;gap:18px;height:100%}.faces a{display:flex;align-items:center;opacity:.75;border-bottom:3px solid transparent;border-top:3px solid transparent;white-space:nowrap}
 .faces a:hover{opacity:1}.faces a[aria-current]{opacity:1;font-weight:700;border-bottom-color:#ff5a45}
 .top .slog{white-space:nowrap}@media(max-width:480px){.top .slog{display:none}}
-@media(max-width:900px){.logo{width:154px;height:50px}}
+@media(max-width:1020px){.logo{width:154px;height:50px}}
 .menu{display:flex;gap:2px;margin-left:auto}
 .menu>li{list-style:none;position:relative;flex:none}
 .menu{padding:0;margin-block:0}
@@ -49,7 +49,7 @@ header.site .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
 .menu>li:hover .drop,.menu>li:focus-within .drop{display:flex}
 .drop div{min-width:170px}.drop b{display:block;font-size:13px;color:var(--mut);margin-bottom:6px}
 .drop a{display:block;padding:5px 0;text-decoration:none;white-space:nowrap}.drop a:hover{color:var(--red)}
-@media(max-width:900px){header.site .wrap{flex-wrap:wrap;gap:0 16px;padding-top:12px}.menu{margin:0;width:100%;overflow-x:auto}.menu>li>a{padding:12px 12px 14px 0}.drop{display:none!important}}
+@media(max-width:1020px){header.site .wrap{flex-wrap:wrap;gap:0 16px;padding-top:12px}.menu{margin:0;width:100%;overflow-x:auto}.menu>li>a{padding:12px 12px 14px 0}.drop{display:none!important}}
 
 .crumbs{font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px}
 
@@ -350,6 +350,12 @@ ol.stops{list-style:none;padding:0;margin:14px 0 22px 8px;border-left:4px solid 
 .look-sea .take{border-radius:14px;margin-top:12px}
 @media(max-width:560px){.look-sea .st3{padding:18px 16px}.look-sea .banner{min-height:0}}
 .stch.two{grid-template-columns:repeat(2,1fr);max-width:640px}
+
+/* airport options: shared van, private car, Uber */
+.tros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin:24px 0 14px}
+.tro{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--red);padding:22px;display:flex;flex-direction:column;scroll-margin-top:90px}
+.tro.uber{border-top-color:var(--ink)}.tro h3{margin:0}.trp{margin:8px 0 2px}.trp b{font:800 26px/1.2 Archivo,sans-serif}.trp span{color:var(--mut)}
+.trb{font-weight:600;margin:4px 0 0}.tro ul{margin:12px 0 18px;padding-left:20px;flex:1}.tro li{margin:6px 0}.tro .btn{width:100%}
 
 /* route maps */
 .rmap{position:relative;border-radius:14px;overflow:hidden;background:#3184a6;aspect-ratio:6/5}
