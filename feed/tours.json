@@ -1035,6 +1035,62 @@
   "rating": null
  },
  {
+  "id": "zipline-du-the-wire",
+  "title": "Zipline above the sea: DU the Wire",
+  "cat": "adv",
+  "price": 60,
+  "child": 0,
+  "hours": 1.5,
+  "summary": "Fly 900 metres above the trees and the edge of the Adriatic, lying face down like Superman, at up to 100 km/h. It is 4 km from the Old Town and costs €60 per person.",
+  "itinerary": [
+   "Meet the instructors at Dubac, 15 minutes before your start",
+   "Harness, helmet, gloves and goggles, then the safety briefing",
+   "Short walk up to the take-off, 175 metres above the sea",
+   "One 900-metre flight in the Superman position",
+   "Short walk back from the landing"
+  ],
+  "includes": [
+   "One ride on the 900-metre zipline",
+   "Harness, helmet, gloves and goggles",
+   "Certified instructors",
+   "Accident insurance"
+  ],
+  "meet": "DU the Wire at Dubac, on the coast road 4 km south of the Old Town, right by the Dubac bus stop. Come 15 minutes early.",
+  "group": "Up to 12",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/zipline-du-the-wire.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "zipline-panorama-srd",
+  "title": "Panorama zipline on Mount Srđ",
+  "cat": "adv",
+  "price": 50,
+  "child": 0,
+  "hours": 3,
+  "summary": "Two zip lines on Mount Srđ, high above the Old Town and the island of Lokrum. Guides drive you up, start you on a training line and bring you back down. You ride each line twice. About 3 hours, €50 per person.",
+  "itinerary": [
+   "Meet at the public garage at Ilijina Glavica",
+   "Drive up Mount Srđ with your guides",
+   "Equipment and safety briefing",
+   "A ride on the training line",
+   "Two zip lines of 250 metres each above the Old Town, and you ride both twice",
+   "Drive back to the meeting point"
+  ],
+  "includes": [
+   "Zipline equipment",
+   "Two English-speaking guides",
+   "Drive from the meeting point up Mount Srđ and back",
+   "Bottle of water",
+   "Insurance"
+  ],
+  "meet": "In front of the public garage at Ilijina Glavica, Zagrebačka 54, about 10 minutes on foot from the Old Town. Come 15 minutes early. The guides drive you up Mount Srđ and back.",
+  "group": "Up to 14",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/zipline-panorama-srd.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
   "id": "atv-panorama",
   "title": "Panorama ATV safari",
   "cat": "adv",
