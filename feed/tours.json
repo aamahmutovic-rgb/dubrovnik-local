@@ -666,6 +666,69 @@
   "rating": null
  },
  {
+  "id": "peljesac-quad-day",
+  "title": "Pelješac day trip: oysters, winery and quad ride",
+  "cat": "trip",
+  "price": 250,
+  "child": 0,
+  "hours": 9,
+  "summary": "A full day on the Pelješac peninsula: fresh oysters in Ston, a local winery, a donkey farm and a quad ride to two big viewpoints. €250 per person, everything included.",
+  "itinerary": [
+   "Pick-up in Dubrovnik and the drive along the coast to Ston",
+   "Fresh oysters in Ston",
+   "Visit to a local winery, to see how the wine is made",
+   "Stop at a donkey farm",
+   "Quad ride of 1 to 1.5 hours on gravel roads above the sea",
+   "Viewpoint towards the island of Hvar",
+   "Viewpoint over Ploče and the mouth of the river Neretva",
+   "Drive back to Dubrovnik"
+  ],
+  "includes": [
+   "Return transport from Dubrovnik",
+   "Fresh oysters in Ston",
+   "Winery visit",
+   "Donkey farm visit",
+   "Quad ride of 1 to 1.5 hours to two viewpoints"
+  ],
+  "meet": "We pick you up in Dubrovnik and confirm the place and time with you.",
+  "group": "Small group",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/peljesac-quad-day.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
+  "id": "peljesac-quad-private",
+  "title": "Private Pelješac day: oysters, winery and quad ride",
+  "cat": "trip",
+  "price": 680,
+  "child": 0,
+  "hours": 9,
+  "summary": "Oysters in Ston, a local winery, a donkey farm and a quad ride to two viewpoints, only for your group. €680 for up to 4 guests, everything included.",
+  "itinerary": [
+   "Pick-up in Dubrovnik and the drive along the coast to Ston",
+   "Fresh oysters in Ston",
+   "Visit to a local winery, to see how the wine is made",
+   "Stop at a donkey farm",
+   "Quad ride of 1 to 1.5 hours on gravel roads above the sea",
+   "Viewpoint towards the island of Hvar",
+   "Viewpoint over Ploče and the mouth of the river Neretva",
+   "Drive back to Dubrovnik"
+  ],
+  "includes": [
+   "Return transport from Dubrovnik",
+   "Fresh oysters in Ston",
+   "Winery visit",
+   "Donkey farm visit",
+   "Quad ride of 1 to 1.5 hours to two viewpoints",
+   "Only your group"
+  ],
+  "meet": "We pick you up in Dubrovnik and confirm the place and time with you.",
+  "group": "Private, up to 4 guests",
+  "url": "https://aamahmutovic-rgb.github.io/dubrovnik-local/tours/peljesac-quad-private.html",
+  "currency": "EUR",
+  "rating": null
+ },
+ {
   "id": "mostar-private-van",
   "title": "Private Mostar and Kravice tour by van",
   "cat": "trip",
